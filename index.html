@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="theme-color" content="#DC2626" />
+  <meta name="background-color" content="#FFFBF5" />
+  <meta name="description" content="Master Japanese in 52 weeks. Learn Hiragana, Katakana, Kanji, Grammar, Keigo, and practice pronunciation with AI." />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Nihongo" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="application-name" content="Nihongo Master" />
+  <meta name="msapplication-TileColor" content="#DC2626" />
+  <meta name="msapplication-navbutton-color" content="#DC2626" />
+  
+  <!-- PWA Manifest -->
+  <link rel="manifest" href="./manifest.json" />
+  
+  <!-- Icons -->
+  <link rel="icon" type="image/png" sizes="72x72" href="./icon-72x72.png" />
+  <link rel="icon" type="image/png" sizes="96x96" href="./icon-96x96.png" />
+  <link rel="icon" type="image/png" sizes="128x128" href="./icon-128x128.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="./icon-192x192.png" />
+  <link rel="icon" type="image/png" sizes="512x512" href="./icon-512x512.png" />
+  <link rel="apple-touch-icon" sizes="72x72" href="./icon-72x72.png" />
+  <link rel="apple-touch-icon" sizes="96x96" href="./icon-96x96.png" />
+  <link rel="apple-touch-icon" sizes="128x128" href="./icon-128x128.png" />
+  <link rel="apple-touch-icon" sizes="144x144" href="./icon-144x144.png" />
+  <link rel="apple-touch-icon" sizes="152x152" href="./icon-152x152.png" />
+  <link rel="apple-touch-icon" sizes="192x192" href="./icon-192x192.png" />
+  <link rel="apple-touch-icon" sizes="512x512" href="./icon-512x512.png" />
+  <link rel="mask-icon" href="./icon-512x512.png" color="#DC2626" />
+  
+  <title>Nihongo Master - 52-Week Japanese Mastery</title>
+  <style>
+    /* Prevent pull-to-refresh on mobile for app-like feel */
+    body { overscroll-behavior-y: contain; }
+    /* Hide scrollbar for cleaner app look */
+    ::-webkit-scrollbar { width: 0px; background: transparent; }
+  </style>
+  <script type="module" crossorigin src="./assets/index-D08W1W9w.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-Qq3DCsTS.css">
+</head>
+<body>
+  <div id="root"></div>
+  <script>
+    // Register Service Worker for offline support
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', () => {
+        navigator.serviceWorker.register('/sw.js')
+          .then(registration => console.log('SW registered:', registration.scope))
+          .catch(error => console.log('SW registration failed:', error));
+      });
+    }
+  </script>
+</body>
+</html>
